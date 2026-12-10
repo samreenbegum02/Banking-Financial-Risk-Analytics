@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+
+# VS Code Settings
+.vscode/
+
+# Windows Files
+Thumbs.db
+
+# Mac Files
+.DS_Store
+
+# Excel Temporary Files
+~$*.xlsx
+
+# Power BI Temporary Files
+*.tmp
